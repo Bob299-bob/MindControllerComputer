@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+numpy
+scipy
+pandas
+matplotlib
+mne
+scikit-learn
+joblib
