@@ -18,12 +18,14 @@ app = FastAPI(
 # Angular frontend connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://mindcontrollercomputer245.vercel.app/"],
+    allow_origins=[
+        "http://localhost:4200",
+        "https://mindcontrollercomputer245.vercel.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
-
 
 MODEL_PATH = "models/bci_model.pkl"
 
