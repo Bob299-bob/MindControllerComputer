@@ -27,7 +27,7 @@ app.add_middleware(
     allow_headers=["*"]
 )
 
-MODEL_PATH = "models/bci_model.pkl"
+MODEL_PATH = "bci_model.pkl"
 
 cached_epochs = None
 
