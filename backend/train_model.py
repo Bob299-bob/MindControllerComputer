@@ -11,7 +11,7 @@ from mne.decoding import CSP
 from eeg_processor import load_eeg_data
 
 
-MODEL_PATH = "models/bci_model.pkl"
+MODEL_PATH = "bci_model.pkl"
 
 
 def train_model():
