@@ -10,10 +10,11 @@ def load_eeg_data(subject=1):
     print("Downloading EEG dataset...")
 
     files = eegbci.load_data(
-        subjects=subject,
-        runs=[4, 8, 12],
-        path="data"
-    )
+    subjects=subject,
+    runs=[4, 8, 12],
+    path="data",
+    update_path=True
+)
 
     raw_list = []
 
